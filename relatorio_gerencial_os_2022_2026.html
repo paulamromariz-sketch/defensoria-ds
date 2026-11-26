@@ -247,7 +247,7 @@ const nf = new Intl.NumberFormat('pt-BR');
 const fmt = n => nf.format(Math.round(n));
 const pct = (v, d = 1) => (v * 100).toLocaleString('pt-BR', {minimumFractionDigits:d, maximumFractionDigits:d}) + '%';
 const sgn = n => (n > 0 ? '+' : n < 0 ? '−' : '') + fmt(Math.abs(n));
-const yLbl = y => isPartial(y) ? `${y}*` : y;
+const yLbl = y => isPartial(y) ? `${y} (jan–out)` : y;
 
 /* ---------- estado ---------- */
 let sel = 'all';
