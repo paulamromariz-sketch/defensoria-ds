@@ -142,8 +142,8 @@ tfoot td{font-weight:700;border-top:2px solid var(--ink)}
       <h1>Relatório Gerencial de Ordens de Serviço · 2022–2026</h1>
     </div>
     <div class="appbar__meta">
-      <span class="pill pill--gold">Dados até <b>&nbsp;set/2026</b></span>
-      <span class="pill">Emitido em <b>&nbsp;14/10/2026</b></span>
+      <span class="pill pill--gold">Dados até <b>&nbsp;out/2026</b></span>
+      <span class="pill">Emitido em <b>&nbsp;26/11/2026</b></span>
     </div>
   </div>
 </header>
@@ -159,7 +159,7 @@ tfoot td{font-weight:700;border-top:2px solid var(--ink)}
 
   <section class="grid">
     <article class="visual c7">
-      <div class="vhead"><div class="vhead__t"><h2 class="vtitle">Abertas × concluídas por ano</h2><div class="vsub">Volume anual de ordens de serviço · 2026 considera jan–set</div></div><button class="vbtn" aria-label="Modo foco" data-focus>⤢</button></div>
+      <div class="vhead"><div class="vhead__t"><h2 class="vtitle">Abertas × concluídas por ano</h2><div class="vsub">Volume anual de ordens de serviço · 2026 considera jan–out</div></div><button class="vbtn" aria-label="Modo foco" data-focus>⤢</button></div>
       <div class="legend"><span><i style="background:var(--s-abert)"></i>Abertas</span><span><i style="background:var(--s-concl)"></i>Concluídas</span></div>
       <div class="chart"><canvas id="cAnual" aria-label="Gráfico de colunas de O.S. abertas e concluídas por ano"></canvas></div>
     </article>
@@ -209,14 +209,14 @@ tfoot td{font-weight:700;border-top:2px solid var(--ink)}
 
   <footer class="foot">
     <span>DPERJ · Engenharia de Manutenção · Relatório gerencial de O.S.</span>
-    <span>Período analisado: jan/2022 a set/2026 · 57 meses</span>
+    <span>Período analisado: jan/2022 a out/2026 · 58 meses</span>
   </footer>
 </main>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-datalabels/2.2.0/chartjs-plugin-datalabels.min.js"></script>
 <script>
-const RAW = {"2022": {"ab": [276, 335, 483, 327, 401, 355, 379, 356, 391, 312, 238, 211], "fe": [269, 260, 397, 279, 376, 272, 295, 362, 353, 399, 271, 229], "co": [195, 205, 297, 200, 274, 195, 223, 271, 255, 284, 187, 167], "pr": [16, 11, 2, 16, 7, 16, 4, 5, 26, 17, 7, 6], "sa": [58, 44, 98, 63, 95, 61, 68, 86, 72, 98, 77, 56]}, "2023": {"ab": [404, 373, 543, 506, 610, 460, 330, 468, 641, 425, 419, 289], "fe": [346, 352, 541, 543, 717, 466, 348, 421, 607, 401, 412, 349], "co": [243, 257, 353, 288, 396, 238, 225, 301, 312, 273, 295, 244], "pr": [21, 15, 58, 129, 163, 91, 22, 13, 182, 17, 10, 22], "sa": [82, 80, 130, 126, 158, 137, 101, 107, 113, 111, 107, 83]}, "2024": {"ab": [561, 487, 680, 867, 848, 820, 1059, 660, 1170, 974, 817, 622], "fe": [430, 485, 648, 818, 898, 864, 1138, 702, 794, 1242, 504, 691], "co": [284, 304, 329, 333, 333, 281, 354, 312, 288, 281, 185, 176], "pr": [30, 78, 198, 327, 427, 466, 674, 291, 387, 839, 240, 429], "sa": [116, 103, 121, 158, 138, 117, 110, 99, 119, 122, 79, 86]}, "2025": {"ab": [1285, 1121, 1116, 1257, 1006, 1321, 1163, 2084, 1839, 2292, 1808, 967], "fe": [1205, 872, 1415, 1009, 1570, 1034, 1616, 1778, 2236, 2385, 1629, 929], "co": [353, 406, 420, 433, 422, 276, 312, 410, 529, 739, 497, 361], "pr": [690, 314, 840, 426, 808, 478, 1084, 1142, 1492, 1473, 1053, 475], "sa": [162, 152, 155, 150, 340, 280, 220, 226, 215, 161, 79, 93]}, "2026": {"ab": [1982, 881, 1986, 1805, 1583, 1597, 1600, 1493, 1597, null, null, null], "fe": [1369, 1620, 1625, 1650, 1772, 1796, 1763, 1525, 1519, null, null, null], "co": [473, 419, 383, 368, 455, 392, 373, 305, 350, null, null, null], "pr": [723, 1106, 1011, 1067, 1084, 1141, 1164, 1011, 989, null, null, null], "sa": [173, 95, 231, 215, 233, 263, 230, 208, 180, null, null, null]}};
+const RAW = {"2022": {"ab": [276, 335, 483, 327, 401, 355, 379, 356, 391, 312, 238, 211], "fe": [269, 260, 397, 279, 376, 272, 295, 362, 353, 399, 271, 229], "co": [195, 205, 297, 200, 274, 195, 223, 271, 255, 284, 187, 167], "pr": [16, 11, 2, 16, 7, 16, 4, 5, 26, 17, 7, 6], "sa": [58, 44, 98, 63, 95, 61, 68, 86, 72, 98, 77, 56]}, "2023": {"ab": [404, 373, 543, 506, 610, 460, 330, 468, 641, 425, 419, 289], "fe": [346, 352, 541, 543, 717, 466, 348, 421, 607, 401, 412, 349], "co": [243, 257, 353, 288, 396, 238, 225, 301, 312, 273, 295, 244], "pr": [21, 15, 58, 129, 163, 91, 22, 13, 182, 17, 10, 22], "sa": [82, 80, 130, 126, 158, 137, 101, 107, 113, 111, 107, 83]}, "2024": {"ab": [561, 487, 680, 867, 848, 820, 1059, 660, 1170, 974, 817, 622], "fe": [430, 485, 648, 818, 898, 864, 1138, 702, 794, 1242, 504, 691], "co": [284, 304, 329, 333, 333, 281, 354, 312, 288, 281, 185, 176], "pr": [30, 78, 198, 327, 427, 466, 674, 291, 387, 839, 240, 429], "sa": [116, 103, 121, 158, 138, 117, 110, 99, 119, 122, 79, 86]}, "2025": {"ab": [1285, 1121, 1116, 1257, 1006, 1321, 1163, 2084, 1839, 2292, 1808, 967], "fe": [1205, 872, 1415, 1009, 1570, 1034, 1616, 1778, 2236, 2385, 1629, 929], "co": [353, 406, 420, 433, 422, 276, 312, 410, 529, 739, 497, 361], "pr": [690, 314, 840, 426, 808, 478, 1084, 1142, 1492, 1473, 1053, 475], "sa": [162, 152, 155, 150, 340, 280, 220, 226, 215, 161, 79, 93]}, "2026": {"ab": [1982, 881, 1986, 1805, 1583, 1597, 1600, 1493, 1597, 1491, null, null], "fe": [1369, 1620, 1625, 1650, 1772, 1796, 1763, 1525, 1529, 1500, null, null], "co": [473, 419, 383, 368, 455, 392, 373, 305, 348, 358, null, null], "pr": [723, 1106, 1011, 1067, 1084, 1141, 1164, 1011, 1002, 955, null, null], "sa": [173, 95, 231, 215, 233, 263, 230, 208, 179, 187, null, null]}};
 const YEARS = Object.keys(RAW);
 const MES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
 const C = {abert:'#2563b8', concl:'#1e9e48', prev:'#1e9e48', corr:'#2563b8', apoio:'#b07d1a', bad:'#b83a2e', ink:'#17211c', ink2:'#46534d', muted:'#76837d', grid:'#edf1ee'};
@@ -258,7 +258,7 @@ if (PDF) document.documentElement.classList.add('pdf');
 
 /* ---------- segmentação ---------- */
 function buildSeg(el, pre, short) {
-[...(short ? [] : [['all','Consolidado']]), ...YEARS.map(y => [y, isPartial(y) && !short ? `${y} (jan–set)` : y])].forEach(([v, t]) => {
+[...(short ? [] : [['all','Consolidado']]), ...YEARS.map(y => [y, isPartial(y) && !short ? `${y} (jan–out)` : y])].forEach(([v, t]) => {
   const b = document.createElement('button');
   b.type = 'button'; b.textContent = t; b.dataset.v = v; b.id = pre + v;
   b.addEventListener('click', () => { sel = v; try { localStorage.setItem('os-ger-sel', v); } catch (e) {} render(); });
@@ -284,8 +284,8 @@ function spark(vals, color, ref) {
 
 /* ---------- KPIs ---------- */
 function delta(cur, prev, kind, polarity) {
-  if (prev == null) return `<span class="flat">${sel === 'all' ? 'Jan/2022 a set/2026 · 57 meses' : 'Ano-base da série'}</span>`;
-  const ref = sel === YEARS[YEARS.length - 1] ? 'jan–set/2025' : String(+sel - 1);
+  if (prev == null) return `<span class="flat">${sel === 'all' ? 'Jan/2022 a out/2026 · 58 meses' : 'Ano-base da série'}</span>`;
+  const ref = sel === YEARS[YEARS.length - 1] ? 'jan–out/2025' : String(+sel - 1);
   let d, txt;
   if (kind === 'pp') { d = (cur - prev) * 100; txt = `${d >= 0 ? '▲' : '▼'} ${Math.abs(d).toLocaleString('pt-BR',{maximumFractionDigits:1, minimumFractionDigits:1})} p.p.`; }
   else if (kind === 'abs') { d = cur - prev; txt = `${d >= 0 ? '▲' : '▼'} ${fmt(Math.abs(d))}`; }
@@ -345,7 +345,7 @@ const cAnual = new Chart(document.getElementById('cAnual'), {
     plugins:{
       datalabels:{display:true, anchor:'end', align:'end', offset:2, color:C.ink2, font:{size:11, weight:'600'}, formatter:v => nf.format(v)},
       tooltip:{callbacks:{
-        title:it => it[0].label.replace('*',' (jan–set)'),
+        title:it => it[0].label.replace('*',' (jan–out)'),
         label:c => ` ${c.dataset.label}: ${nf.format(c.raw)}`,
         afterBody:it => { const a = anual[it[0].dataIndex]; return [`Taxa de atendimento: ${pct(a.taxa)}`]; }
       }}
@@ -383,7 +383,7 @@ const cMix = new Chart(document.getElementById('cMix'), {
     plugins:{
       datalabels:{display:c => c.dataset.data[c.dataIndex] >= 7, color:'#fff', font:{size:11, weight:'600'}, formatter:v => Math.round(v) + '%'},
       tooltip:{mode:'index', intersect:false, callbacks:{
-        title:it => it[0].label.replace('*',' (jan–set)'),
+        title:it => it[0].label.replace('*',' (jan–out)'),
         label:c => { const m = mix[c.dataIndex], q = {prev:m.a.pr, corr:m.a.co, apoio:m.a.sa}[c.dataset.key]; return ` ${c.dataset.label}: ${c.raw.toLocaleString('pt-BR')}% (${nf.format(q)})`; }
       }}
     },
@@ -453,7 +453,7 @@ function renderInsights() {
       p:`A manutenção deixou de ser majoritariamente reativa. Desde ${YEARS.find(y => A[y].pPrev > .5)}, a preventiva é a principal natureza atendida.`},
     {t:'ok', k:'Equilíbrio', h:`Taxa de atendimento de ${pct(tot.taxa)} no período`,
       p:`Foram ${fmt(tot.fe)} concluídas para ${fmt(tot.ab)} abertas. Desde ${YEARS[1]}, a taxa anual ficou entre ${pct(Math.min(...YEARS.slice(1).map(y => A[y].taxa)))} e ${pct(Math.max(...YEARS.slice(1).map(y => A[y].taxa)))}.`},
-    {t:'info', k:'2026', h:`Abertas ${A[last].ab >= p25.ab ? '+' : '−'}${pct(Math.abs(a26.ab / p25.ab - 1))} e concluídas ${a26.fe >= p25.fe ? '+' : '−'}${pct(Math.abs(a26.fe / p25.fe - 1))} vs jan–set/2025`,
+    {t:'info', k:'2026', h:`Abertas ${A[last].ab >= p25.ab ? '+' : '−'}${pct(Math.abs(a26.ab / p25.ab - 1))} e concluídas ${a26.fe >= p25.fe ? '+' : '−'}${pct(Math.abs(a26.fe / p25.fe - 1))} vs jan–out/2025`,
       p:`Ritmo de ${fmt(a26.feMes)} conclusões por mês, acima do recorde anual de ${lf} (${fmt(A[lf].feMes)}/mês).`},
   ];
   document.getElementById('insights').innerHTML = items.map(i => `
@@ -467,7 +467,7 @@ function renderResumo() {
   const body = YEARS.map((y, i) => {
     const a = agg(rowsOf(y)), pv = prevOf(y), b = pv ? agg(pv) : null;
     const v = b ? (a.fe / b.fe - 1) : null;
-    return `<tr class="${sel === y ? 'row-sel' : ''}"><td><b>${y}</b>${isPartial(y) ? ' <span style="color:var(--muted)">jan–set</span>' : ''}</td>
+    return `<tr class="${sel === y ? 'row-sel' : ''}"><td><b>${y}</b>${isPartial(y) ? ' <span style="color:var(--muted)">jan–out</span>' : ''}</td>
       <td>${fmt(a.ab)}</td><td>${fmt(a.fe)}</td><td>${pct(a.taxa)}</td>
       <td>${fmt(a.feMes)}</td>
       <td class="${v == null ? '' : v >= 0 ? 'up-good' : 'up-bad'}">${v == null ? '—' : (v >= 0 ? '▲ ' : '▼ ') + pct(Math.abs(v))}</td>
@@ -500,7 +500,7 @@ function render() {
   document.querySelectorAll('#seg button, #segNat button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === sel)));
   const rows = rowsOf(sel);
   document.getElementById('ctx').textContent = sel === 'all'
-    ? 'Exibindo jan/2022 a set/2026 · clique em uma coluna para filtrar o ano'
+    ? 'Exibindo jan/2022 a out/2026 · clique em uma coluna para filtrar o ano'
     : `Exibindo ${rows[0].lbl} a ${rows[rows.length - 1].lbl} · ${rows.length} meses`;
   renderKpis();
 
@@ -517,7 +517,7 @@ function render() {
   cMensal.data.datasets[0].data = rows.map(r => r.ab);
   cMensal.data.datasets[1].data = rows.map(r => r.fe);
   cMensal.update();
-  document.getElementById('subMensal').textContent = sel === 'all' ? 'O.S. abertas e concluídas por mês · jan/2022 a set/2026' : `O.S. abertas e concluídas por mês · ${sel}`;
+  document.getElementById('subMensal').textContent = sel === 'all' ? 'O.S. abertas e concluídas por mês · jan/2022 a out/2026' : `O.S. abertas e concluídas por mês · ${sel}`;
 
   const a = agg(rows);
   cDonut.data.datasets[0].data = [a.pr, a.co, a.sa];
@@ -531,7 +531,7 @@ function render() {
   cNat.data.labels = lbl;
   cNat.data.datasets.forEach(d => d.data = rows.map(r => r[d.key]));
   cNat.update();
-  document.getElementById('subNat').textContent = sel === 'all' ? '' : `Quantidade mensal por natureza · ${sel}${isPartial(sel) ? ' (jan–set)' : ''}`;
+  document.getElementById('subNat').textContent = sel === 'all' ? '' : `Quantidade mensal por natureza · ${sel}${isPartial(sel) ? ' (jan–out)' : ''}`;
   renderNatTable(rows);
 
   renderResumo();
